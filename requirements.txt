@@ -1,0 +1,3 @@
+# For running ask_books.py + book_server.py on your laptop (Python 3.10+)
+mcp>=2.3,<3
+requests

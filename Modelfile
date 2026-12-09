@@ -1,0 +1,6 @@
+# Ollama recipe for the fine-tuned model. The notebook writes this file next to the GGUF
+# inside book_model_for_ollama.zip. Usage: ollama create book-tools -f Modelfile
+FROM ./book-tools-q4_k_m.gguf
+PARAMETER temperature 0
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"

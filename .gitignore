@@ -1,0 +1,9 @@
+*.gguf
+*.zip
+book_model_for_ollama/
+book_model/
+book_model_gguf/
+book_lora/
+outputs/
+.venv/
+__pycache__/
